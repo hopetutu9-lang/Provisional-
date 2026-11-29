@@ -5,7 +5,7 @@ import cookieParser from "cookie-parser";
 import helmet from "helmet";
 import rateLimit from "express-rate-limit";
 import pinoHttp from "pino-http";
-import router from "./routes";
+import router from "./routes/index.ts";
 import { logger } from "./lib/logger";
 
 const app: Express = express();
